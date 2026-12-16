@@ -1,0 +1,41 @@
+:root {
+    --primary:      #1e3a5f;
+    --primary-dark: #12243b;
+    --gold:         #c9a227;
+    --bg:           #f4efe6;
+    --text:         #2a2622;
+    --muted:        #6c757d;
+}
+nav{
+    background-color: var(--primary);
+    padding: 10px 0;
+}
+
+#site-logo {
+    height: 64px;
+}
+
+#main-nav .nav-link {
+    color: var(--bg);
+    font-size: 18px;
+}
+
+#main-nav .nav-link.active {
+    color: var(--gold);
+}
+
+.search-box {
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#search-bar {
+    background-color: var(--primary-dark);
+    color: var(--bg);
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    padding: 6px 14px;
+    width: 200px;
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f0d27a"/><stop offset="0.5" stop-color="#c9a227"/><stop offset="1" stop-color="#8f7314"/>
+  </linearGradient>
+  <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6e6a64"/><stop offset="1" stop-color="#3a3733"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#f0d27a" stop-opacity="0.55"/><stop offset="1" stop-color="#f0d27a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0d1f17"/><stop offset="1" stop-color="#06100b"/>
+  </linearGradient>
+  <path id="arcTop" d="M 86 256 A 170 170 0 0 1 426 256"/>
+  <path id="arcBot" d="M 70 256 A 186 186 0 0 0 442 256"/>
+</defs>
+<circle cx="256" cy="256" r="250" fill="url(#gold)"/>
+<circle cx="256" cy="256" r="238" fill="#1a1a1a"/>
+<circle cx="256" cy="256" r="146" fill="#24221f" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="256" cy="256" r="226" fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="2 8"/>
+<text font-family="FrankRuehl, 'Frank Ruehl', David, serif" font-weight="bold" font-size="40" fill="url(#gold)" letter-spacing="1">
+  <textPath href="#arcTop" startOffset="50%" text-anchor="middle">בית הקברות של הטכנולוגיה</textPath></text>
+<text font-family="Georgia, serif" font-size="25" fill="#c9a227" letter-spacing="6">
+  <textPath href="#arcBot" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">EST. 1979 · REST IN PIXELS</textPath></text>
+<text x="62" y="262" text-anchor="middle" font-size="22" fill="#c9a227">★</text><text x="450" y="262" text-anchor="middle" font-size="22" fill="#c9a227">★</text>
+<circle cx="256" cy="200" r="120" fill="url(#glow)"/>
+<g clip-path="none">
+  <line x1="170" y1="390" x2="342" y2="330" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="170" y1="390" x2="342" y2="330" stroke="#d7dbe0" stroke-width="7" stroke-linecap="round"/>
+  <line x1="342" y1="390" x2="170" y2="330" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="342" y1="390" x2="170" y2="330" stroke="#d7dbe0" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(170 330) rotate(-70)"><rect x="-15" y="-24" width="30" height="40" rx="5" fill="url(#gold)" stroke="#1a1a1a" stroke-width="4"/><rect x="-10" y="-44" width="20" height="22" rx="2" fill="#d7dbe0" stroke="#1a1a1a" stroke-width="4"/><rect x="-5" y="-38" width="4" height="6" fill="#1a1a1a"/><rect x="2" y="-38" width="4" height="6" fill="#1a1a1a"/></g><g transform="translate(342 330) rotate(70)"><rect x="-15" y="-24" width="30" height="40" rx="5" fill="url(#gold)" stroke="#1a1a1a" stroke-width="4"/><rect x="-10" y="-44" width="20" height="22" rx="2" fill="#d7dbe0" stroke="#1a1a1a" stroke-width="4"/><rect x="-5" y="-38" width="4" height="6" fill="#1a1a1a"/><rect x="2" y="-38" width="4" height="6" fill="#1a1a1a"/></g>
+</g>
+<ellipse cx="256" cy="154" rx="46" ry="12" fill="none" stroke="url(#gold)" stroke-width="9"/><path d="M181.0 372 V247.0 A75.0 75.0 0 0 1 331.0 247.0 V372 Z" fill="url(#stone)" stroke="#1a1a1a" stroke-width="7" stroke-linejoin="round"/><path d="M181.0 372 V247.0 A75.0 75.0 0 0 1 331.0 247.0 V372 Z" fill="none" stroke="#c9a227" stroke-width="3" transform="translate(256 372) scale(0.88) translate(-256 -372)" opacity="0.9"/><rect x="206" y="234" width="100" height="58" rx="8" fill="url(#scr)" stroke="#1a1a1a" stroke-width="4"/><polyline points="214,264 232,264 239,248 247,280 255,256 261,264 298,264" fill="none" stroke="#51cf66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="298" cy="264" r="4" fill="#ff6b6b"/><text x="256" y="332" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="26" letter-spacing="4" fill="url(#gold)">R.I.P</text>
+<path d="M176 372 H336" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round"/>
+<g fill="#5c8a3a" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M184 372 l7 -22 l6 22 z"/><path d="M196 372 l5 -14 l5 14 z"/>
+  <path d="M316 372 l6 -20 l6 20 z"/><path d="M306 372 l4 -12 l5 12 z"/>
+</g></svg>
