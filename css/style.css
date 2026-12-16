@@ -8,7 +8,6 @@
 }
 nav{
     background-color: var(--primary);
-    padding: 10px 0;
 }
 
 #site-logo {
@@ -25,7 +24,6 @@ nav{
 }
 
 .search-box {
-    margin-right: auto;
     display: flex;
     align-items: center;
     gap: 6px;
@@ -38,4 +36,7 @@ nav{
     border-radius: 20px;
     padding: 6px 14px;
     width: 200px;
+}
+main{
+    background-color: var(--bg);
 }
